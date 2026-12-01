@@ -1,0 +1,19 @@
+# Hannes Software Type Pad - 808 Classic
+# MIDI note/CC name map
+
+51 Ride Bell
+50 Cowbell
+49 Crash
+48 Shaker
+47 Hi Conga
+46 Open Hat
+45 High Tom
+44 Pedal Hat
+43 Mid Tom
+42 Closed Hat
+41 Low Tom
+40 Snap Snare
+39 Hand Clap
+38 Snare 808
+37 Sub Rim
+36 Kick 808
