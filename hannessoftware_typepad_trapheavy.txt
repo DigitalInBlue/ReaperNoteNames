@@ -1,0 +1,19 @@
+# Hannes Software Type Pad - Trap Heavy
+# MIDI note/CC name map
+
+51 Ride Bell
+50 Cowbell
+49 Crash
+48 Shaker
+47 Hi Conga
+46 Open Hat
+45 High Tom
+44 Pedal Hat
+43 Mid Tom
+42 Closed Hat
+41 Low Tom
+40 Snap Snare
+39 Hand Clap
+38 Trap Snare
+37 808 Sub
+36 Punch Kick

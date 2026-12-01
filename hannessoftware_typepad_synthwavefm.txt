@@ -1,0 +1,19 @@
+# Hannes Software Type Pad - Synthwave FM
+# MIDI note/CC name map
+
+51 Ride Bell
+50 FM Bell
+49 Crash
+48 Shaker
+47 Hi Conga
+46 Open Hat
+45 High Tom
+44 Pedal Hat
+43 Mid Tom
+42 Closed Hat
+41 Low Tom
+40 Snap Snare
+39 Hand Clap
+38 Gated Snare
+37 Sub Rim
+36 Linn Kick
